@@ -2,6 +2,11 @@
 
 *Every system is connected. Every decision leaves a mark.*
 
+**▶ Play it: [city-hall-rouge.vercel.app](https://city-hall-rouge.vercel.app)**
+
+Needs a browser with WebGL. Nothing is stored server-side — saves live in your
+own browser, and the whole game runs offline once loaded.
+
 An open-ended, single-player 3D mayor-governance simulation set on one fixed
 low-poly isometric city diorama. The city already exists — five districts,
 twenty-five major buildings, eight interlocking public systems. You do not build
@@ -39,6 +44,12 @@ Then open the printed URL (usually `http://localhost:5173`).
 | `npm run test:watch` | Vitest in watch mode |
 | `npm run test:e2e` | End-to-end tests (Playwright, runs against the production build) |
 | `npm run verify` | lint → typecheck → tests → build, in that order |
+
+To smoke-test the live deployment instead of a local build:
+
+```bash
+npx playwright test smoke-production --project=desktop-chromium
+```
 
 Playwright needs its browser once:
 
