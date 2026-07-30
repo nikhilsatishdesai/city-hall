@@ -1,0 +1,3500 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "title": "CITY HALL",
+    "tagline": "Every system is connected. Every decision leaves a mark.",
+    "currency": "MC",
+    "defaultSeed": 742019,
+    "simulationStart": "2032-04-01T06:00:00",
+    "tickMinutes": 1
+  },
+  "world": {
+    "population": 128000,
+    "treasury": 1250,
+    "emergencyReserve": 220,
+    "debt": 340,
+    "dailyRevenue": 118,
+    "dailyOperatingCost": 103,
+    "publicTrust": 61,
+    "civilLiberties": 78,
+    "institutionalIntegrity": 72,
+    "inequality": 48,
+    "environment": 63
+  },
+  "districts": [
+    {
+      "id": "civic_centre",
+      "name": "Civic Centre",
+      "populationShare": 0.16,
+      "income": 67,
+      "infrastructureAge": 42,
+      "density": 74,
+      "baselineTrust": 61,
+      "vulnerabilities": {
+        "traffic": 1.25,
+        "protest": 1.35,
+        "symbolic": 1.5
+      },
+      "focus": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "old_town",
+      "name": "Old Town",
+      "populationShare": 0.23,
+      "income": 45,
+      "infrastructureAge": 78,
+      "density": 86,
+      "baselineTrust": 57,
+      "vulnerabilities": {
+        "fire": 1.4,
+        "water": 1.35,
+        "crime": 1.15
+      },
+      "focus": [
+        -6,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "riverside",
+      "name": "Riverside",
+      "populationShare": 0.25,
+      "income": 52,
+      "infrastructureAge": 55,
+      "density": 58,
+      "baselineTrust": 63,
+      "vulnerabilities": {
+        "flood": 1.55,
+        "health": 1.1,
+        "water": 1.15
+      },
+      "focus": [
+        4,
+        0,
+        5
+      ]
+    },
+    {
+      "id": "industrial_belt",
+      "name": "Industrial Belt",
+      "populationShare": 0.15,
+      "income": 49,
+      "infrastructureAge": 64,
+      "density": 46,
+      "baselineTrust": 51,
+      "vulnerabilities": {
+        "pollution": 1.5,
+        "fire": 1.45,
+        "corruption": 1.2
+      },
+      "focus": [
+        5,
+        0,
+        -4
+      ]
+    },
+    {
+      "id": "university_heights",
+      "name": "University Heights",
+      "populationShare": 0.21,
+      "income": 72,
+      "infrastructureAge": 31,
+      "density": 69,
+      "baselineTrust": 66,
+      "vulnerabilities": {
+        "cyber": 1.35,
+        "protest": 1.25,
+        "traffic": 1.1
+      },
+      "focus": [
+        -4,
+        0,
+        -5
+      ]
+    }
+  ],
+  "buildings": [
+    {
+      "id": "city_hall",
+      "name": "City Hall",
+      "district": "civic_centre",
+      "type": "government",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "governance",
+        "economy"
+      ],
+      "backup": true
+    },
+    {
+      "id": "central_hospital",
+      "name": "Central Hospital",
+      "district": "civic_centre",
+      "type": "hospital",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "health",
+        "electricity",
+        "water",
+        "mobility"
+      ],
+      "backup": true
+    },
+    {
+      "id": "police_hq",
+      "name": "Police Headquarters",
+      "district": "civic_centre",
+      "type": "police",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "law_order",
+        "electricity",
+        "mobility"
+      ],
+      "backup": true
+    },
+    {
+      "id": "courthouse",
+      "name": "Civic Courthouse",
+      "district": "civic_centre",
+      "type": "court",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "law_order",
+        "governance"
+      ],
+      "backup": false
+    },
+    {
+      "id": "central_interchange",
+      "name": "Central Interchange",
+      "district": "civic_centre",
+      "type": "transit",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "mobility",
+        "electricity"
+      ],
+      "backup": false
+    },
+    {
+      "id": "old_market",
+      "name": "Old Market",
+      "district": "old_town",
+      "type": "commercial",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "economy",
+        "mobility",
+        "law_order"
+      ],
+      "backup": false
+    },
+    {
+      "id": "old_town_apartments",
+      "name": "Old Town Apartments",
+      "district": "old_town",
+      "type": "residential",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "electricity",
+        "water",
+        "health"
+      ],
+      "backup": false
+    },
+    {
+      "id": "heritage_block",
+      "name": "Heritage Block",
+      "district": "old_town",
+      "type": "mixed_use",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "fire_disaster",
+        "economy"
+      ],
+      "backup": false
+    },
+    {
+      "id": "community_clinic",
+      "name": "Community Clinic",
+      "district": "old_town",
+      "type": "clinic",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "health",
+        "electricity",
+        "water"
+      ],
+      "backup": false
+    },
+    {
+      "id": "riverside_school",
+      "name": "Riverside School",
+      "district": "riverside",
+      "type": "school",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "health",
+        "mobility",
+        "governance"
+      ],
+      "backup": false
+    },
+    {
+      "id": "riverside_apartments",
+      "name": "Riverside Homes",
+      "district": "riverside",
+      "type": "residential",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "electricity",
+        "water",
+        "health"
+      ],
+      "backup": false
+    },
+    {
+      "id": "riverfront_park",
+      "name": "Riverfront Park",
+      "district": "riverside",
+      "type": "park",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "governance",
+        "health"
+      ],
+      "backup": false
+    },
+    {
+      "id": "water_pump",
+      "name": "Riverside Pumping Station",
+      "district": "riverside",
+      "type": "utility",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "water",
+        "electricity"
+      ],
+      "backup": false
+    },
+    {
+      "id": "fire_station",
+      "name": "Central Fire Station",
+      "district": "riverside",
+      "type": "fire_station",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "fire_disaster",
+        "water",
+        "mobility"
+      ],
+      "backup": true
+    },
+    {
+      "id": "power_plant",
+      "name": "Municipal Power Plant",
+      "district": "industrial_belt",
+      "type": "power",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "electricity",
+        "economy"
+      ],
+      "backup": false
+    },
+    {
+      "id": "main_substation",
+      "name": "Main Substation",
+      "district": "industrial_belt",
+      "type": "substation",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "electricity"
+      ],
+      "backup": false
+    },
+    {
+      "id": "sewage_plant",
+      "name": "Sewage Treatment Plant",
+      "district": "industrial_belt",
+      "type": "utility",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "water",
+        "health"
+      ],
+      "backup": false
+    },
+    {
+      "id": "waste_depot",
+      "name": "Waste Depot",
+      "district": "industrial_belt",
+      "type": "waste",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "water",
+        "health",
+        "fire_disaster",
+        "economy"
+      ],
+      "backup": false
+    },
+    {
+      "id": "factory_row",
+      "name": "Factory Row",
+      "district": "industrial_belt",
+      "type": "industrial",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "economy",
+        "electricity",
+        "fire_disaster"
+      ],
+      "backup": false
+    },
+    {
+      "id": "logistics_yard",
+      "name": "Logistics Yard",
+      "district": "industrial_belt",
+      "type": "logistics",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "mobility",
+        "economy",
+        "law_order"
+      ],
+      "backup": false
+    },
+    {
+      "id": "university",
+      "name": "City University",
+      "district": "university_heights",
+      "type": "university",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "economy",
+        "governance",
+        "mobility"
+      ],
+      "backup": false
+    },
+    {
+      "id": "tech_centre",
+      "name": "Technology Centre",
+      "district": "university_heights",
+      "type": "office",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "economy",
+        "electricity",
+        "law_order"
+      ],
+      "backup": false
+    },
+    {
+      "id": "cultural_centre",
+      "name": "Cultural Centre",
+      "district": "university_heights",
+      "type": "culture",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "governance",
+        "economy"
+      ],
+      "backup": false
+    },
+    {
+      "id": "student_housing",
+      "name": "Student Housing",
+      "district": "university_heights",
+      "type": "residential",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "electricity",
+        "water",
+        "health"
+      ],
+      "backup": false
+    },
+    {
+      "id": "bus_depot",
+      "name": "Municipal Bus Depot",
+      "district": "university_heights",
+      "type": "transit",
+      "selectable": true,
+      "capacity": 70,
+      "condition": 68,
+      "staffing": 70,
+      "systemLinks": [
+        "mobility",
+        "economy"
+      ],
+      "backup": false
+    }
+  ],
+  "systems": [
+    {
+      "id": "electricity",
+      "name": "Electricity",
+      "capacity": 78,
+      "demand": 62,
+      "condition": 68,
+      "staffing": 72,
+      "coverage": 82,
+      "reserve": 18,
+      "maintenanceBacklog": 34,
+      "operatingCost": 42,
+      "dependencies": [],
+      "downstream": [
+        "water",
+        "mobility",
+        "health",
+        "law_order"
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Water & Sanitation",
+      "capacity": 76,
+      "demand": 61,
+      "condition": 61,
+      "staffing": 70,
+      "coverage": 80,
+      "reserve": 20,
+      "maintenanceBacklog": 41,
+      "operatingCost": 39,
+      "dependencies": [
+        "electricity"
+      ],
+      "downstream": [
+        "health",
+        "fire_disaster",
+        "mobility"
+      ]
+    },
+    {
+      "id": "mobility",
+      "name": "Mobility & Transport",
+      "capacity": 72,
+      "demand": 66,
+      "condition": 66,
+      "staffing": 68,
+      "coverage": 75,
+      "reserve": 10,
+      "maintenanceBacklog": 28,
+      "operatingCost": 36,
+      "dependencies": [
+        "electricity"
+      ],
+      "downstream": [
+        "health",
+        "fire_disaster",
+        "law_order",
+        "economy"
+      ]
+    },
+    {
+      "id": "health",
+      "name": "Healthcare & Public Health",
+      "capacity": 68,
+      "demand": 56,
+      "condition": 73,
+      "staffing": 64,
+      "coverage": 76,
+      "reserve": 14,
+      "maintenanceBacklog": 22,
+      "operatingCost": 48,
+      "dependencies": [
+        "electricity",
+        "water",
+        "mobility"
+      ],
+      "downstream": [
+        "governance"
+      ]
+    },
+    {
+      "id": "fire_disaster",
+      "name": "Fire & Disaster Response",
+      "capacity": 67,
+      "demand": 42,
+      "condition": 71,
+      "staffing": 69,
+      "coverage": 70,
+      "reserve": 16,
+      "maintenanceBacklog": 25,
+      "operatingCost": 31,
+      "dependencies": [
+        "water",
+        "mobility"
+      ],
+      "downstream": [
+        "health",
+        "economy",
+        "governance"
+      ]
+    },
+    {
+      "id": "law_order",
+      "name": "Law & Order",
+      "capacity": 70,
+      "demand": 52,
+      "condition": 74,
+      "staffing": 69,
+      "coverage": 72,
+      "reserve": 12,
+      "maintenanceBacklog": 20,
+      "operatingCost": 44,
+      "dependencies": [
+        "electricity",
+        "mobility",
+        "governance"
+      ],
+      "downstream": [
+        "economy",
+        "governance"
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "Economy & Finance",
+      "capacity": 70,
+      "demand": 58,
+      "condition": 65,
+      "staffing": 75,
+      "coverage": 68,
+      "reserve": 22,
+      "maintenanceBacklog": 15,
+      "operatingCost": 33,
+      "dependencies": [
+        "electricity",
+        "water",
+        "mobility",
+        "law_order"
+      ],
+      "downstream": [
+        "electricity",
+        "water",
+        "mobility",
+        "health",
+        "fire_disaster",
+        "law_order",
+        "governance"
+      ]
+    },
+    {
+      "id": "governance",
+      "name": "Governance & Trust",
+      "capacity": 66,
+      "demand": 51,
+      "condition": 70,
+      "staffing": 67,
+      "coverage": 65,
+      "reserve": 10,
+      "maintenanceBacklog": 18,
+      "operatingCost": 27,
+      "dependencies": [
+        "economy"
+      ],
+      "downstream": [
+        "law_order",
+        "economy"
+      ]
+    }
+  ],
+  "metrics": [
+    "infrastructureReliability",
+    "financialStability",
+    "publicSafety",
+    "publicHealth",
+    "mobility",
+    "environmentalQuality",
+    "economicVitality",
+    "publicTrust",
+    "civilLiberties",
+    "institutionalIntegrity",
+    "inequality",
+    "resilience"
+  ],
+  "incidentTemplates": [
+    {
+      "id": "local_blackout",
+      "name": "Local Blackout",
+      "category": "utilities",
+      "primarySystem": "electricity",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.35,
+      "initialSeverity": "developing",
+      "escalationMinutes": 180,
+      "cooldownMinutes": 1440,
+      "responseActionIds": [
+        "dispatch_repair_crew",
+        "emergency_power_purchase",
+        "scheduled_load_shedding",
+        "activate_backup_generators"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -3,
+        "trust": -1,
+        "budget": -5
+      },
+      "linkedRisks": [
+        "signal_failure",
+        "pump_failure",
+        "burglary_spike"
+      ],
+      "visualCue": "utilities"
+    },
+    {
+      "id": "transformer_overload",
+      "name": "Transformer Overload",
+      "category": "utilities",
+      "primarySystem": "electricity",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.43,
+      "initialSeverity": "developing",
+      "escalationMinutes": 240,
+      "cooldownMinutes": 1800,
+      "responseActionIds": [
+        "scheduled_load_shedding",
+        "dispatch_repair_crew",
+        "upgrade_substation"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -4,
+        "trust": -2,
+        "budget": -6
+      },
+      "linkedRisks": [],
+      "visualCue": "utilities"
+    },
+    {
+      "id": "power_plant_fuel_shortage",
+      "name": "Power Plant Fuel Shortage",
+      "category": "utilities",
+      "primarySystem": "electricity",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.51,
+      "initialSeverity": "developing",
+      "escalationMinutes": 300,
+      "cooldownMinutes": 2160,
+      "responseActionIds": [
+        "emergency_power_purchase",
+        "scheduled_load_shedding",
+        "emergency_procurement"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -5,
+        "trust": -3,
+        "budget": -7
+      },
+      "linkedRisks": [],
+      "visualCue": "utilities"
+    },
+    {
+      "id": "cable_fire",
+      "name": "Underground Cable Fire",
+      "category": "utilities",
+      "primarySystem": "electricity",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.59,
+      "initialSeverity": "developing",
+      "escalationMinutes": 360,
+      "cooldownMinutes": 2520,
+      "responseActionIds": [
+        "dispatch_repair_crew",
+        "dispatch_fire_units",
+        "close_and_reroute"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -6,
+        "trust": -4,
+        "budget": -8
+      },
+      "linkedRisks": [],
+      "visualCue": "utilities"
+    },
+    {
+      "id": "power_theft_network",
+      "name": "Power Theft Network",
+      "category": "law_order",
+      "primarySystem": "law_order",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.67,
+      "initialSeverity": "developing",
+      "escalationMinutes": 420,
+      "cooldownMinutes": 1440,
+      "responseActionIds": [
+        "anti_theft_grid_audit",
+        "deploy_detectives",
+        "increase_patrols"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -7,
+        "trust": -1,
+        "budget": -9
+      },
+      "linkedRisks": [],
+      "visualCue": "law_order"
+    },
+    {
+      "id": "pump_failure",
+      "name": "Water Pump Failure",
+      "category": "utilities",
+      "primarySystem": "water",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.75,
+      "initialSeverity": "developing",
+      "escalationMinutes": 180,
+      "cooldownMinutes": 1800,
+      "responseActionIds": [
+        "dispatch_repair_crew",
+        "dispatch_water_tankers",
+        "activate_backup_generators"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -8,
+        "trust": -2,
+        "budget": -10
+      },
+      "linkedRisks": [],
+      "visualCue": "utilities"
+    },
+    {
+      "id": "major_pipe_burst",
+      "name": "Major Pipe Burst",
+      "category": "utilities",
+      "primarySystem": "water",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.83,
+      "initialSeverity": "developing",
+      "escalationMinutes": 240,
+      "cooldownMinutes": 2160,
+      "responseActionIds": [
+        "isolate_water_zone",
+        "dispatch_repair_crew",
+        "replace_pipe_section"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -3,
+        "trust": -3,
+        "budget": -11
+      },
+      "linkedRisks": [
+        "road_subsidence",
+        "signal_failure"
+      ],
+      "visualCue": "utilities"
+    },
+    {
+      "id": "water_contamination",
+      "name": "Water Contamination Alert",
+      "category": "health",
+      "primarySystem": "water",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.35,
+      "initialSeverity": "developing",
+      "escalationMinutes": 300,
+      "cooldownMinutes": 2520,
+      "responseActionIds": [
+        "boil_water_advisory",
+        "isolate_water_zone",
+        "emergency_chlorination"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -4,
+        "trust": -4,
+        "budget": -12
+      },
+      "linkedRisks": [
+        "infectious_disease_cluster",
+        "hospital_overcrowding"
+      ],
+      "visualCue": "health"
+    },
+    {
+      "id": "sewage_overflow",
+      "name": "Sewage Overflow",
+      "category": "utilities",
+      "primarySystem": "water",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.43,
+      "initialSeverity": "developing",
+      "escalationMinutes": 360,
+      "cooldownMinutes": 1440,
+      "responseActionIds": [
+        "dispatch_repair_crew",
+        "emergency_procurement",
+        "public_health_campaign"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -5,
+        "trust": -1,
+        "budget": -13
+      },
+      "linkedRisks": [
+        "food_poisoning_cluster",
+        "severe_air_pollution"
+      ],
+      "visualCue": "utilities"
+    },
+    {
+      "id": "reservoir_depletion",
+      "name": "Reservoir Depletion",
+      "category": "weather",
+      "primarySystem": "water",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.51,
+      "initialSeverity": "developing",
+      "escalationMinutes": 420,
+      "cooldownMinutes": 1800,
+      "responseActionIds": [
+        "dispatch_water_tankers",
+        "raise_service_fees",
+        "request_regional_assistance"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -6,
+        "trust": -2,
+        "budget": -14
+      },
+      "linkedRisks": [],
+      "visualCue": "weather"
+    },
+    {
+      "id": "illegal_water_connections",
+      "name": "Illegal Water Connections",
+      "category": "law_order",
+      "primarySystem": "law_order",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.59,
+      "initialSeverity": "developing",
+      "escalationMinutes": 180,
+      "cooldownMinutes": 2160,
+      "responseActionIds": [
+        "audit_contract",
+        "deploy_detectives",
+        "community_policing"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -7,
+        "trust": -3,
+        "budget": -5
+      },
+      "linkedRisks": [],
+      "visualCue": "law_order"
+    },
+    {
+      "id": "signal_failure",
+      "name": "Traffic Signal Failure",
+      "category": "mobility",
+      "primarySystem": "mobility",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.67,
+      "initialSeverity": "developing",
+      "escalationMinutes": 240,
+      "cooldownMinutes": 2520,
+      "responseActionIds": [
+        "deploy_traffic_police",
+        "retime_signals",
+        "dispatch_repair_crew"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -8,
+        "trust": -4,
+        "budget": -6
+      },
+      "linkedRisks": [
+        "multi_vehicle_collision",
+        "ambulance_gridlock"
+      ],
+      "visualCue": "mobility"
+    },
+    {
+      "id": "multi_vehicle_collision",
+      "name": "Multi-Vehicle Collision",
+      "category": "mobility",
+      "primarySystem": "mobility",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.75,
+      "initialSeverity": "developing",
+      "escalationMinutes": 300,
+      "cooldownMinutes": 1440,
+      "responseActionIds": [
+        "close_and_reroute",
+        "deploy_traffic_police",
+        "open_temporary_clinic"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -3,
+        "trust": -1,
+        "budget": -7
+      },
+      "linkedRisks": [
+        "hospital_overcrowding"
+      ],
+      "visualCue": "mobility"
+    },
+    {
+      "id": "bus_depot_breakdown",
+      "name": "Bus Depot Breakdown",
+      "category": "mobility",
+      "primarySystem": "mobility",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.83,
+      "initialSeverity": "developing",
+      "escalationMinutes": 360,
+      "cooldownMinutes": 1800,
+      "responseActionIds": [
+        "temporary_bus_service",
+        "dispatch_repair_crew",
+        "emergency_procurement"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -4,
+        "trust": -2,
+        "budget": -8
+      },
+      "linkedRisks": [],
+      "visualCue": "mobility"
+    },
+    {
+      "id": "transit_strike",
+      "name": "Transit Staff Strike",
+      "category": "economy",
+      "primarySystem": "mobility",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.35,
+      "initialSeverity": "developing",
+      "escalationMinutes": 420,
+      "cooldownMinutes": 2160,
+      "responseActionIds": [
+        "settle_worker_dispute",
+        "temporary_bus_service",
+        "hire_temporary_workers"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -5,
+        "trust": -3,
+        "budget": -9
+      },
+      "linkedRisks": [],
+      "visualCue": "economy"
+    },
+    {
+      "id": "bridge_closure",
+      "name": "Bridge Safety Closure",
+      "category": "mobility",
+      "primarySystem": "mobility",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.43,
+      "initialSeverity": "developing",
+      "escalationMinutes": 180,
+      "cooldownMinutes": 2520,
+      "responseActionIds": [
+        "close_and_reroute",
+        "repair_road_segment",
+        "request_regional_assistance"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -6,
+        "trust": -4,
+        "budget": -10
+      },
+      "linkedRisks": [],
+      "visualCue": "mobility"
+    },
+    {
+      "id": "road_subsidence",
+      "name": "Road Subsidence",
+      "category": "mobility",
+      "primarySystem": "mobility",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.51,
+      "initialSeverity": "developing",
+      "escalationMinutes": 240,
+      "cooldownMinutes": 1440,
+      "responseActionIds": [
+        "close_and_reroute",
+        "repair_road_segment",
+        "drainage_upgrade"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -7,
+        "trust": -1,
+        "budget": -11
+      },
+      "linkedRisks": [],
+      "visualCue": "mobility"
+    },
+    {
+      "id": "fuel_shortage",
+      "name": "Municipal Fuel Shortage",
+      "category": "economy",
+      "primarySystem": "economy",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.59,
+      "initialSeverity": "developing",
+      "escalationMinutes": 300,
+      "cooldownMinutes": 1800,
+      "responseActionIds": [
+        "emergency_procurement",
+        "temporary_bus_service",
+        "scheduled_load_shedding"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -8,
+        "trust": -2,
+        "budget": -12
+      },
+      "linkedRisks": [],
+      "visualCue": "economy"
+    },
+    {
+      "id": "ambulance_gridlock",
+      "name": "Ambulance Trapped in Gridlock",
+      "category": "health",
+      "primarySystem": "health",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.67,
+      "initialSeverity": "developing",
+      "escalationMinutes": 360,
+      "cooldownMinutes": 2160,
+      "responseActionIds": [
+        "protect_emergency_route",
+        "deploy_traffic_police",
+        "open_temporary_clinic"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -3,
+        "trust": -3,
+        "budget": -13
+      },
+      "linkedRisks": [],
+      "visualCue": "health"
+    },
+    {
+      "id": "hospital_overcrowding",
+      "name": "Hospital Overcrowding",
+      "category": "health",
+      "primarySystem": "health",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.75,
+      "initialSeverity": "developing",
+      "escalationMinutes": 420,
+      "cooldownMinutes": 2520,
+      "responseActionIds": [
+        "open_temporary_clinic",
+        "recall_medical_staff",
+        "expand_hospital_capacity"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -4,
+        "trust": -4,
+        "budget": -14
+      },
+      "linkedRisks": [],
+      "visualCue": "health"
+    },
+    {
+      "id": "medicine_shortage",
+      "name": "Medicine Shortage",
+      "category": "health",
+      "primarySystem": "health",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.83,
+      "initialSeverity": "developing",
+      "escalationMinutes": 180,
+      "cooldownMinutes": 1440,
+      "responseActionIds": [
+        "emergency_medicine_purchase",
+        "request_regional_assistance",
+        "audit_contract"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -5,
+        "trust": -1,
+        "budget": -5
+      },
+      "linkedRisks": [],
+      "visualCue": "health"
+    },
+    {
+      "id": "food_poisoning_cluster",
+      "name": "Food Poisoning Cluster",
+      "category": "health",
+      "primarySystem": "health",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.35,
+      "initialSeverity": "developing",
+      "escalationMinutes": 240,
+      "cooldownMinutes": 1800,
+      "responseActionIds": [
+        "public_health_campaign",
+        "open_temporary_clinic",
+        "audit_contract"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -6,
+        "trust": -2,
+        "budget": -6
+      },
+      "linkedRisks": [],
+      "visualCue": "health"
+    },
+    {
+      "id": "heat_illness_surge",
+      "name": "Heat Illness Surge",
+      "category": "health",
+      "primarySystem": "health",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.43,
+      "initialSeverity": "developing",
+      "escalationMinutes": 300,
+      "cooldownMinutes": 2160,
+      "responseActionIds": [
+        "open_emergency_shelters",
+        "recall_medical_staff",
+        "public_health_campaign"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -7,
+        "trust": -3,
+        "budget": -7
+      },
+      "linkedRisks": [],
+      "visualCue": "health"
+    },
+    {
+      "id": "infectious_disease_cluster",
+      "name": "Infectious Disease Cluster",
+      "category": "health",
+      "primarySystem": "health",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.51,
+      "initialSeverity": "developing",
+      "escalationMinutes": 360,
+      "cooldownMinutes": 2520,
+      "responseActionIds": [
+        "open_temporary_clinic",
+        "public_health_campaign",
+        "request_regional_assistance"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -8,
+        "trust": -4,
+        "budget": -8
+      },
+      "linkedRisks": [],
+      "visualCue": "health"
+    },
+    {
+      "id": "residential_fire",
+      "name": "Residential Fire",
+      "category": "fire",
+      "primarySystem": "fire_disaster",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.59,
+      "initialSeverity": "developing",
+      "escalationMinutes": 420,
+      "cooldownMinutes": 1440,
+      "responseActionIds": [
+        "dispatch_fire_units",
+        "evacuate_block",
+        "request_regional_fire_support"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -3,
+        "trust": -1,
+        "budget": -9
+      },
+      "linkedRisks": [],
+      "visualCue": "fire"
+    },
+    {
+      "id": "industrial_fire",
+      "name": "Industrial Fire",
+      "category": "fire",
+      "primarySystem": "fire_disaster",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.67,
+      "initialSeverity": "developing",
+      "escalationMinutes": 180,
+      "cooldownMinutes": 1800,
+      "responseActionIds": [
+        "dispatch_fire_units",
+        "request_regional_fire_support",
+        "evacuate_block"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -4,
+        "trust": -2,
+        "budget": -10
+      },
+      "linkedRisks": [
+        "severe_air_pollution",
+        "hospital_overcrowding"
+      ],
+      "visualCue": "fire"
+    },
+    {
+      "id": "chemical_leak",
+      "name": "Chemical Leak",
+      "category": "disaster",
+      "primarySystem": "fire_disaster",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.75,
+      "initialSeverity": "developing",
+      "escalationMinutes": 240,
+      "cooldownMinutes": 2160,
+      "responseActionIds": [
+        "evacuate_block",
+        "request_regional_assistance",
+        "open_emergency_shelters"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -5,
+        "trust": -3,
+        "budget": -11
+      },
+      "linkedRisks": [],
+      "visualCue": "disaster"
+    },
+    {
+      "id": "building_collapse",
+      "name": "Building Collapse",
+      "category": "disaster",
+      "primarySystem": "fire_disaster",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.83,
+      "initialSeverity": "developing",
+      "escalationMinutes": 300,
+      "cooldownMinutes": 2520,
+      "responseActionIds": [
+        "request_regional_assistance",
+        "open_temporary_clinic",
+        "evacuate_block"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -6,
+        "trust": -4,
+        "budget": -12
+      },
+      "linkedRisks": [],
+      "visualCue": "disaster"
+    },
+    {
+      "id": "river_flood",
+      "name": "River Flood",
+      "category": "weather",
+      "primarySystem": "fire_disaster",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.35,
+      "initialSeverity": "developing",
+      "escalationMinutes": 360,
+      "cooldownMinutes": 1440,
+      "responseActionIds": [
+        "open_emergency_shelters",
+        "evacuate_block",
+        "request_regional_assistance"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -7,
+        "trust": -1,
+        "budget": -13
+      },
+      "linkedRisks": [
+        "local_blackout",
+        "major_pipe_burst",
+        "ambulance_gridlock"
+      ],
+      "visualCue": "weather"
+    },
+    {
+      "id": "landfill_fire",
+      "name": "Landfill Fire",
+      "category": "fire",
+      "primarySystem": "fire_disaster",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.43,
+      "initialSeverity": "developing",
+      "escalationMinutes": 420,
+      "cooldownMinutes": 1800,
+      "responseActionIds": [
+        "dispatch_fire_units",
+        "close_and_reroute",
+        "audit_contract"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -8,
+        "trust": -2,
+        "budget": -14
+      },
+      "linkedRisks": [],
+      "visualCue": "fire"
+    },
+    {
+      "id": "burglary_spike",
+      "name": "Burglary Spike",
+      "category": "law_order",
+      "primarySystem": "law_order",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.51,
+      "initialSeverity": "developing",
+      "escalationMinutes": 180,
+      "cooldownMinutes": 2160,
+      "responseActionIds": [
+        "increase_patrols",
+        "community_policing",
+        "street_lighting_program"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -3,
+        "trust": -3,
+        "budget": -5
+      },
+      "linkedRisks": [],
+      "visualCue": "law_order"
+    },
+    {
+      "id": "vehicle_theft_ring",
+      "name": "Vehicle Theft Ring",
+      "category": "law_order",
+      "primarySystem": "law_order",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.59,
+      "initialSeverity": "developing",
+      "escalationMinutes": 240,
+      "cooldownMinutes": 2520,
+      "responseActionIds": [
+        "deploy_detectives",
+        "increase_patrols",
+        "community_policing"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -4,
+        "trust": -4,
+        "budget": -6
+      },
+      "linkedRisks": [],
+      "visualCue": "law_order"
+    },
+    {
+      "id": "market_extortion",
+      "name": "Market Extortion Complaints",
+      "category": "law_order",
+      "primarySystem": "law_order",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.67,
+      "initialSeverity": "developing",
+      "escalationMinutes": 300,
+      "cooldownMinutes": 1440,
+      "responseActionIds": [
+        "anti_extortion_task_force",
+        "deploy_detectives",
+        "independent_anti_corruption_probe"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -5,
+        "trust": -1,
+        "budget": -7
+      },
+      "linkedRisks": [],
+      "visualCue": "law_order"
+    },
+    {
+      "id": "gang_confrontation",
+      "name": "Gang Confrontation",
+      "category": "law_order",
+      "primarySystem": "law_order",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.75,
+      "initialSeverity": "developing",
+      "escalationMinutes": 360,
+      "cooldownMinutes": 1800,
+      "responseActionIds": [
+        "increase_patrols",
+        "protect_emergency_route",
+        "community_policing"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -6,
+        "trust": -2,
+        "budget": -8
+      },
+      "linkedRisks": [],
+      "visualCue": "law_order"
+    },
+    {
+      "id": "contract_infiltration",
+      "name": "Organised Crime in Contracting",
+      "category": "law_order",
+      "primarySystem": "law_order",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.83,
+      "initialSeverity": "developing",
+      "escalationMinutes": 420,
+      "cooldownMinutes": 2160,
+      "responseActionIds": [
+        "audit_contract",
+        "independent_anti_corruption_probe",
+        "cancel_contract"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -7,
+        "trust": -3,
+        "budget": -9
+      },
+      "linkedRisks": [],
+      "visualCue": "law_order"
+    },
+    {
+      "id": "traffic_cyberattack",
+      "name": "Cyberattack on Traffic Controls",
+      "category": "law_order",
+      "primarySystem": "law_order",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.35,
+      "initialSeverity": "developing",
+      "escalationMinutes": 180,
+      "cooldownMinutes": 2520,
+      "responseActionIds": [
+        "cybercrime_unit",
+        "deploy_traffic_police",
+        "request_regional_assistance"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -8,
+        "trust": -4,
+        "budget": -10
+      },
+      "linkedRisks": [
+        "signal_failure",
+        "ambulance_gridlock"
+      ],
+      "visualCue": "law_order"
+    },
+    {
+      "id": "coordinated_vandalism",
+      "name": "Coordinated Vandalism",
+      "category": "law_order",
+      "primarySystem": "law_order",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.43,
+      "initialSeverity": "developing",
+      "escalationMinutes": 240,
+      "cooldownMinutes": 1440,
+      "responseActionIds": [
+        "increase_patrols",
+        "deploy_detectives",
+        "community_policing"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -3,
+        "trust": -1,
+        "budget": -11
+      },
+      "linkedRisks": [],
+      "visualCue": "law_order"
+    },
+    {
+      "id": "peaceful_protest",
+      "name": "Peaceful Public Protest",
+      "category": "governance",
+      "primarySystem": "governance",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.51,
+      "initialSeverity": "developing",
+      "escalationMinutes": 300,
+      "cooldownMinutes": 1800,
+      "responseActionIds": [
+        "negotiate_protest",
+        "protect_emergency_route",
+        "publish_records"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -4,
+        "trust": -2,
+        "budget": -12
+      },
+      "linkedRisks": [
+        "protest_escalation"
+      ],
+      "visualCue": "governance"
+    },
+    {
+      "id": "protest_escalation",
+      "name": "Protest Escalation",
+      "category": "law_order",
+      "primarySystem": "law_order",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.59,
+      "initialSeverity": "developing",
+      "escalationMinutes": 360,
+      "cooldownMinutes": 2160,
+      "responseActionIds": [
+        "negotiate_protest",
+        "deploy_crowd_control",
+        "protect_emergency_route"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -5,
+        "trust": -3,
+        "budget": -13
+      },
+      "linkedRisks": [
+        "public_disorder"
+      ],
+      "visualCue": "law_order"
+    },
+    {
+      "id": "public_disorder",
+      "name": "Serious Public Disorder",
+      "category": "law_order",
+      "primarySystem": "law_order",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.67,
+      "initialSeverity": "developing",
+      "escalationMinutes": 420,
+      "cooldownMinutes": 2520,
+      "responseActionIds": [
+        "deploy_crowd_control",
+        "temporary_curfew",
+        "request_regional_assistance"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -6,
+        "trust": -4,
+        "budget": -14
+      },
+      "linkedRisks": [],
+      "visualCue": "law_order"
+    },
+    {
+      "id": "police_misconduct_claim",
+      "name": "Police Misconduct Allegation",
+      "category": "governance",
+      "primarySystem": "governance",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.75,
+      "initialSeverity": "developing",
+      "escalationMinutes": 180,
+      "cooldownMinutes": 1440,
+      "responseActionIds": [
+        "independent_misconduct_probe",
+        "suspend_accused_officers",
+        "publish_records"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -7,
+        "trust": -1,
+        "budget": -5
+      },
+      "linkedRisks": [],
+      "visualCue": "governance"
+    },
+    {
+      "id": "evidence_tampering",
+      "name": "Evidence Tampering Allegation",
+      "category": "governance",
+      "primarySystem": "governance",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.83,
+      "initialSeverity": "developing",
+      "escalationMinutes": 240,
+      "cooldownMinutes": 1800,
+      "responseActionIds": [
+        "independent_misconduct_probe",
+        "suspend_accused_officers",
+        "deploy_detectives"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -8,
+        "trust": -2,
+        "budget": -6
+      },
+      "linkedRisks": [],
+      "visualCue": "governance"
+    },
+    {
+      "id": "procurement_scandal",
+      "name": "Procurement Scandal",
+      "category": "governance",
+      "primarySystem": "governance",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.35,
+      "initialSeverity": "developing",
+      "escalationMinutes": 300,
+      "cooldownMinutes": 2160,
+      "responseActionIds": [
+        "audit_contract",
+        "publish_records",
+        "independent_anti_corruption_probe"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -3,
+        "trust": -3,
+        "budget": -7
+      },
+      "linkedRisks": [
+        "document_leak",
+        "department_resignation"
+      ],
+      "visualCue": "governance"
+    },
+    {
+      "id": "document_leak",
+      "name": "Leaked Municipal Documents",
+      "category": "governance",
+      "primarySystem": "governance",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.43,
+      "initialSeverity": "developing",
+      "escalationMinutes": 360,
+      "cooldownMinutes": 2520,
+      "responseActionIds": [
+        "publish_records",
+        "independent_anti_corruption_probe",
+        "cybercrime_unit"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -4,
+        "trust": -4,
+        "budget": -8
+      },
+      "linkedRisks": [],
+      "visualCue": "governance"
+    },
+    {
+      "id": "department_resignation",
+      "name": "Department Head Resignation",
+      "category": "governance",
+      "primarySystem": "governance",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.51,
+      "initialSeverity": "developing",
+      "escalationMinutes": 420,
+      "cooldownMinutes": 1440,
+      "responseActionIds": [
+        "hire_temporary_workers",
+        "publish_records",
+        "cut_department_spending"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -5,
+        "trust": -1,
+        "budget": -9
+      },
+      "linkedRisks": [],
+      "visualCue": "governance"
+    },
+    {
+      "id": "waste_service_failure",
+      "name": "Waste Collection Failure",
+      "category": "economy",
+      "primarySystem": "economy",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.59,
+      "initialSeverity": "developing",
+      "escalationMinutes": 180,
+      "cooldownMinutes": 1800,
+      "responseActionIds": [
+        "hire_temporary_workers",
+        "settle_worker_dispute",
+        "emergency_procurement"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -6,
+        "trust": -2,
+        "budget": -10
+      },
+      "linkedRisks": [
+        "landfill_fire",
+        "food_poisoning_cluster"
+      ],
+      "visualCue": "economy"
+    },
+    {
+      "id": "misinformation_wave",
+      "name": "Misinformation Wave",
+      "category": "governance",
+      "primarySystem": "governance",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.67,
+      "initialSeverity": "developing",
+      "escalationMinutes": 240,
+      "cooldownMinutes": 2160,
+      "responseActionIds": [
+        "publish_records",
+        "public_health_campaign",
+        "cybercrime_unit"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -7,
+        "trust": -3,
+        "budget": -11
+      },
+      "linkedRisks": [],
+      "visualCue": "governance"
+    },
+    {
+      "id": "business_closures",
+      "name": "Wave of Business Closures",
+      "category": "economy",
+      "primarySystem": "economy",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.75,
+      "initialSeverity": "developing",
+      "escalationMinutes": 300,
+      "cooldownMinutes": 2520,
+      "responseActionIds": [
+        "issue_municipal_bonds",
+        "raise_service_fees",
+        "youth_employment_program"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -8,
+        "trust": -4,
+        "budget": -12
+      },
+      "linkedRisks": [],
+      "visualCue": "economy"
+    },
+    {
+      "id": "debt_shock",
+      "name": "Municipal Debt Shock",
+      "category": "economy",
+      "primarySystem": "economy",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.83,
+      "initialSeverity": "developing",
+      "escalationMinutes": 360,
+      "cooldownMinutes": 1440,
+      "responseActionIds": [
+        "cut_department_spending",
+        "issue_municipal_bonds",
+        "raise_service_fees"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -3,
+        "trust": -1,
+        "budget": -13
+      },
+      "linkedRisks": [],
+      "visualCue": "economy"
+    },
+    {
+      "id": "severe_air_pollution",
+      "name": "Severe Air Pollution",
+      "category": "weather",
+      "primarySystem": "health",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.35,
+      "initialSeverity": "developing",
+      "escalationMinutes": 420,
+      "cooldownMinutes": 1800,
+      "responseActionIds": [
+        "public_health_campaign",
+        "congestion_charge",
+        "audit_contract"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -4,
+        "trust": -2,
+        "budget": -14
+      },
+      "linkedRisks": [],
+      "visualCue": "weather"
+    },
+    {
+      "id": "heavy_rainfall",
+      "name": "Heavy Rainfall",
+      "category": "weather",
+      "primarySystem": "water",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.43,
+      "initialSeverity": "developing",
+      "escalationMinutes": 180,
+      "cooldownMinutes": 2160,
+      "responseActionIds": [
+        "open_emergency_shelters",
+        "drainage_upgrade",
+        "request_regional_assistance"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -5,
+        "trust": -3,
+        "budget": -5
+      },
+      "linkedRisks": [],
+      "visualCue": "weather"
+    },
+    {
+      "id": "storm_damage",
+      "name": "Storm Damage",
+      "category": "weather",
+      "primarySystem": "fire_disaster",
+      "eligibleDistricts": [
+        "civic_centre",
+        "old_town",
+        "riverside",
+        "industrial_belt",
+        "university_heights"
+      ],
+      "baseWeight": 0.51,
+      "initialSeverity": "developing",
+      "escalationMinutes": 240,
+      "cooldownMinutes": 2520,
+      "responseActionIds": [
+        "dispatch_repair_crew",
+        "open_emergency_shelters",
+        "request_regional_assistance"
+      ],
+      "riskMultipliers": {
+        "lowCondition": 1.45,
+        "highLoad": 1.35,
+        "lowTrust": 1.15,
+        "activeDisruption": 1.25
+      },
+      "effects": {
+        "systemCondition": -6,
+        "trust": -4,
+        "budget": -6
+      },
+      "linkedRisks": [],
+      "visualCue": "weather"
+    }
+  ],
+  "actions": [
+    {
+      "id": "dispatch_repair_crew",
+      "name": "Dispatch Repair Crew",
+      "class": "immediate",
+      "cost": 45,
+      "staffUse": 1,
+      "systems": [
+        "electricity",
+        "water",
+        "mobility"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "emergency_power_purchase",
+      "name": "Purchase Emergency Power",
+      "class": "immediate",
+      "cost": 90,
+      "staffUse": 0,
+      "systems": [
+        "electricity"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "scheduled_load_shedding",
+      "name": "Scheduled Load Shedding",
+      "class": "administrative",
+      "cost": 10,
+      "staffUse": 0,
+      "systems": [
+        "electricity"
+      ],
+      "delayMinutes": 240,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "activate_backup_generators",
+      "name": "Activate Backup Generators",
+      "class": "immediate",
+      "cost": 25,
+      "staffUse": 0,
+      "systems": [
+        "electricity",
+        "health",
+        "law_order"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "upgrade_substation",
+      "name": "Upgrade Substation",
+      "class": "infrastructure",
+      "cost": 180,
+      "staffUse": 2,
+      "systems": [
+        "electricity"
+      ],
+      "delayMinutes": 1440,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "anti_theft_grid_audit",
+      "name": "Grid Loss & Theft Audit",
+      "class": "administrative",
+      "cost": 55,
+      "staffUse": 2,
+      "systems": [
+        "electricity",
+        "law_order"
+      ],
+      "delayMinutes": 240,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "isolate_water_zone",
+      "name": "Isolate Water Zone",
+      "class": "immediate",
+      "cost": 25,
+      "staffUse": 1,
+      "systems": [
+        "water"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "dispatch_water_tankers",
+      "name": "Dispatch Water Tankers",
+      "class": "immediate",
+      "cost": 50,
+      "staffUse": 1,
+      "systems": [
+        "water",
+        "health"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "replace_pipe_section",
+      "name": "Replace Pipe Section",
+      "class": "infrastructure",
+      "cost": 140,
+      "staffUse": 2,
+      "systems": [
+        "water"
+      ],
+      "delayMinutes": 1440,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "boil_water_advisory",
+      "name": "Issue Water Safety Advisory",
+      "class": "administrative",
+      "cost": 8,
+      "staffUse": 0,
+      "systems": [
+        "water",
+        "governance"
+      ],
+      "delayMinutes": 240,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "emergency_chlorination",
+      "name": "Emergency Treatment",
+      "class": "immediate",
+      "cost": 65,
+      "staffUse": 1,
+      "systems": [
+        "water",
+        "health"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "drainage_upgrade",
+      "name": "Upgrade Drainage",
+      "class": "infrastructure",
+      "cost": 170,
+      "staffUse": 3,
+      "systems": [
+        "water",
+        "mobility"
+      ],
+      "delayMinutes": 1440,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "retime_signals",
+      "name": "Ret-time Traffic Signals",
+      "class": "administrative",
+      "cost": 20,
+      "staffUse": 1,
+      "systems": [
+        "mobility"
+      ],
+      "delayMinutes": 240,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "deploy_traffic_police",
+      "name": "Deploy Traffic Police",
+      "class": "immediate",
+      "cost": 35,
+      "staffUse": 2,
+      "systems": [
+        "mobility",
+        "law_order"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "close_and_reroute",
+      "name": "Close Road and Reroute",
+      "class": "immediate",
+      "cost": 15,
+      "staffUse": 1,
+      "systems": [
+        "mobility"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "temporary_bus_service",
+      "name": "Add Temporary Bus Service",
+      "class": "immediate",
+      "cost": 55,
+      "staffUse": 2,
+      "systems": [
+        "mobility"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "repair_road_segment",
+      "name": "Repair Road Segment",
+      "class": "infrastructure",
+      "cost": 110,
+      "staffUse": 2,
+      "systems": [
+        "mobility"
+      ],
+      "delayMinutes": 1440,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "congestion_charge",
+      "name": "Introduce Congestion Charge",
+      "class": "policy",
+      "cost": 35,
+      "staffUse": 1,
+      "systems": [
+        "mobility",
+        "economy",
+        "governance"
+      ],
+      "delayMinutes": 1440,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 720
+    },
+    {
+      "id": "open_temporary_clinic",
+      "name": "Open Temporary Clinic",
+      "class": "immediate",
+      "cost": 75,
+      "staffUse": 2,
+      "systems": [
+        "health"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "recall_medical_staff",
+      "name": "Recall Medical Staff",
+      "class": "administrative",
+      "cost": 45,
+      "staffUse": 2,
+      "systems": [
+        "health"
+      ],
+      "delayMinutes": 240,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "emergency_medicine_purchase",
+      "name": "Emergency Medicine Purchase",
+      "class": "immediate",
+      "cost": 85,
+      "staffUse": 0,
+      "systems": [
+        "health",
+        "economy"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "expand_hospital_capacity",
+      "name": "Expand Hospital Capacity",
+      "class": "infrastructure",
+      "cost": 220,
+      "staffUse": 3,
+      "systems": [
+        "health"
+      ],
+      "delayMinutes": 1440,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "public_health_campaign",
+      "name": "Public Health Campaign",
+      "class": "policy",
+      "cost": 40,
+      "staffUse": 1,
+      "systems": [
+        "health",
+        "governance"
+      ],
+      "delayMinutes": 1440,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 720
+    },
+    {
+      "id": "dispatch_fire_units",
+      "name": "Dispatch Fire Units",
+      "class": "immediate",
+      "cost": 40,
+      "staffUse": 2,
+      "systems": [
+        "fire_disaster"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "request_regional_fire_support",
+      "name": "Request Regional Fire Support",
+      "class": "emergency",
+      "cost": 80,
+      "staffUse": 0,
+      "systems": [
+        "fire_disaster",
+        "governance"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 720
+    },
+    {
+      "id": "evacuate_block",
+      "name": "Evacuate Affected Block",
+      "class": "emergency",
+      "cost": 35,
+      "staffUse": 2,
+      "systems": [
+        "fire_disaster",
+        "law_order"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 720
+    },
+    {
+      "id": "fire_safety_inspections",
+      "name": "Citywide Fire Inspections",
+      "class": "administrative",
+      "cost": 65,
+      "staffUse": 3,
+      "systems": [
+        "fire_disaster"
+      ],
+      "delayMinutes": 240,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "modernise_fire_equipment",
+      "name": "Modernise Fire Equipment",
+      "class": "infrastructure",
+      "cost": 160,
+      "staffUse": 2,
+      "systems": [
+        "fire_disaster"
+      ],
+      "delayMinutes": 1440,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "increase_patrols",
+      "name": "Increase Patrols",
+      "class": "immediate",
+      "cost": 45,
+      "staffUse": 3,
+      "systems": [
+        "law_order"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "deploy_detectives",
+      "name": "Deploy Detectives",
+      "class": "administrative",
+      "cost": 55,
+      "staffUse": 2,
+      "systems": [
+        "law_order"
+      ],
+      "delayMinutes": 240,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "community_policing",
+      "name": "Expand Community Policing",
+      "class": "policy",
+      "cost": 75,
+      "staffUse": 3,
+      "systems": [
+        "law_order",
+        "governance"
+      ],
+      "delayMinutes": 1440,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 720
+    },
+    {
+      "id": "street_lighting_program",
+      "name": "Expand Street Lighting",
+      "class": "infrastructure",
+      "cost": 120,
+      "staffUse": 2,
+      "systems": [
+        "law_order",
+        "electricity"
+      ],
+      "delayMinutes": 1440,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "youth_employment_program",
+      "name": "Youth Employment Programme",
+      "class": "policy",
+      "cost": 105,
+      "staffUse": 3,
+      "systems": [
+        "law_order",
+        "economy"
+      ],
+      "delayMinutes": 1440,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 720
+    },
+    {
+      "id": "anti_extortion_task_force",
+      "name": "Anti-Extortion Task Force",
+      "class": "administrative",
+      "cost": 85,
+      "staffUse": 3,
+      "systems": [
+        "law_order"
+      ],
+      "delayMinutes": 240,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "cybercrime_unit",
+      "name": "Create Cybercrime Unit",
+      "class": "infrastructure",
+      "cost": 135,
+      "staffUse": 3,
+      "systems": [
+        "law_order",
+        "governance"
+      ],
+      "delayMinutes": 1440,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "negotiate_protest",
+      "name": "Negotiate with Organisers",
+      "class": "administrative",
+      "cost": 15,
+      "staffUse": 2,
+      "systems": [
+        "law_order",
+        "governance"
+      ],
+      "delayMinutes": 240,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "protect_emergency_route",
+      "name": "Protect Emergency Access Route",
+      "class": "immediate",
+      "cost": 25,
+      "staffUse": 2,
+      "systems": [
+        "law_order",
+        "mobility"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "deploy_crowd_control",
+      "name": "Deploy Crowd-Control Units",
+      "class": "emergency",
+      "cost": 60,
+      "staffUse": 4,
+      "systems": [
+        "law_order",
+        "governance"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": -8,
+      "integrityImpact": 0,
+      "durationMinutes": 720
+    },
+    {
+      "id": "temporary_curfew",
+      "name": "Impose Temporary Curfew",
+      "class": "emergency",
+      "cost": 70,
+      "staffUse": 4,
+      "systems": [
+        "law_order",
+        "governance",
+        "economy"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": -8,
+      "integrityImpact": 0,
+      "durationMinutes": 720
+    },
+    {
+      "id": "independent_misconduct_probe",
+      "name": "Independent Misconduct Investigation",
+      "class": "administrative",
+      "cost": 65,
+      "staffUse": 2,
+      "systems": [
+        "law_order",
+        "governance"
+      ],
+      "delayMinutes": 240,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 6,
+      "durationMinutes": 180
+    },
+    {
+      "id": "suspend_accused_officers",
+      "name": "Suspend Accused Officers",
+      "class": "administrative",
+      "cost": 20,
+      "staffUse": 1,
+      "systems": [
+        "law_order",
+        "governance"
+      ],
+      "delayMinutes": 240,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "police_training_program",
+      "name": "Police Training Programme",
+      "class": "policy",
+      "cost": 90,
+      "staffUse": 3,
+      "systems": [
+        "law_order"
+      ],
+      "delayMinutes": 1440,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 720
+    },
+    {
+      "id": "audit_contract",
+      "name": "Audit Municipal Contract",
+      "class": "administrative",
+      "cost": 50,
+      "staffUse": 2,
+      "systems": [
+        "governance",
+        "economy"
+      ],
+      "delayMinutes": 240,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 6,
+      "durationMinutes": 180
+    },
+    {
+      "id": "cancel_contract",
+      "name": "Cancel Contractor",
+      "class": "administrative",
+      "cost": 35,
+      "staffUse": 1,
+      "systems": [
+        "governance",
+        "economy"
+      ],
+      "delayMinutes": 240,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "emergency_procurement",
+      "name": "Emergency Procurement",
+      "class": "emergency",
+      "cost": 100,
+      "staffUse": 1,
+      "systems": [
+        "governance",
+        "economy"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 720
+    },
+    {
+      "id": "publish_records",
+      "name": "Publish Municipal Records",
+      "class": "administrative",
+      "cost": 10,
+      "staffUse": 1,
+      "systems": [
+        "governance"
+      ],
+      "delayMinutes": 240,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 6,
+      "durationMinutes": 180
+    },
+    {
+      "id": "independent_anti_corruption_probe",
+      "name": "Independent Anti-Corruption Probe",
+      "class": "administrative",
+      "cost": 80,
+      "staffUse": 3,
+      "systems": [
+        "governance",
+        "law_order"
+      ],
+      "delayMinutes": 240,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 6,
+      "durationMinutes": 180
+    },
+    {
+      "id": "settle_worker_dispute",
+      "name": "Negotiate Worker Settlement",
+      "class": "administrative",
+      "cost": 70,
+      "staffUse": 2,
+      "systems": [
+        "economy",
+        "governance"
+      ],
+      "delayMinutes": 240,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "hire_temporary_workers",
+      "name": "Hire Temporary Workers",
+      "class": "immediate",
+      "cost": 60,
+      "staffUse": 2,
+      "systems": [
+        "economy"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "issue_municipal_bonds",
+      "name": "Issue Municipal Bonds",
+      "class": "policy",
+      "cost": 20,
+      "staffUse": 1,
+      "systems": [
+        "economy"
+      ],
+      "delayMinutes": 1440,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 720
+    },
+    {
+      "id": "cut_department_spending",
+      "name": "Emergency Spending Cut",
+      "class": "administrative",
+      "cost": 0,
+      "staffUse": 0,
+      "systems": [
+        "economy"
+      ],
+      "delayMinutes": 240,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "raise_service_fees",
+      "name": "Raise Service Fees",
+      "class": "policy",
+      "cost": 5,
+      "staffUse": 1,
+      "systems": [
+        "economy",
+        "governance"
+      ],
+      "delayMinutes": 1440,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 720
+    },
+    {
+      "id": "preventive_maintenance_drive",
+      "name": "Preventive Maintenance Drive",
+      "class": "policy",
+      "cost": 140,
+      "staffUse": 4,
+      "systems": [
+        "electricity",
+        "water",
+        "mobility"
+      ],
+      "delayMinutes": 1440,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 720
+    },
+    {
+      "id": "open_emergency_shelters",
+      "name": "Open Emergency Shelters",
+      "class": "immediate",
+      "cost": 55,
+      "staffUse": 2,
+      "systems": [
+        "health",
+        "fire_disaster",
+        "governance"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 180
+    },
+    {
+      "id": "request_regional_assistance",
+      "name": "Request Regional Assistance",
+      "class": "emergency",
+      "cost": 95,
+      "staffUse": 0,
+      "systems": [
+        "health",
+        "fire_disaster",
+        "law_order",
+        "governance"
+      ],
+      "delayMinutes": 0,
+      "trustImpact": 0,
+      "civilLibertyImpact": 0,
+      "integrityImpact": 0,
+      "durationMinutes": 720
+    }
+  ],
+  "gameModes": [
+    {
+      "id": "endless",
+      "name": "Endless Mayor",
+      "description": "Run the city indefinitely."
+    },
+    {
+      "id": "term",
+      "name": "Four-Year Term",
+      "description": "Complete one simulated mayoral term and receive a multidimensional report."
+    },
+    {
+      "id": "crisis",
+      "name": "Crisis Start",
+      "description": "Begin with active interconnected vulnerabilities."
+    },
+    {
+      "id": "custom",
+      "name": "Custom City",
+      "description": "Choose seed, pressure and starting conditions."
+    }
+  ],
+  "difficultyPresets": [
+    {
+      "id": "civic",
+      "name": "Civic",
+      "degradation": 0.75,
+      "incidentRate": 0.75,
+      "warningFactor": 1.35,
+      "cascadeStrength": 0.75
+    },
+    {
+      "id": "standard",
+      "name": "Standard",
+      "degradation": 1.0,
+      "incidentRate": 1.0,
+      "warningFactor": 1.0,
+      "cascadeStrength": 1.0
+    },
+    {
+      "id": "hard",
+      "name": "Hard City",
+      "degradation": 1.25,
+      "incidentRate": 1.25,
+      "warningFactor": 0.8,
+      "cascadeStrength": 1.25
+    },
+    {
+      "id": "unforgiving",
+      "name": "Unforgiving",
+      "degradation": 1.5,
+      "incidentRate": 1.5,
+      "warningFactor": 0.65,
+      "cascadeStrength": 1.45
+    }
+  ],
+  "weatherStates": [
+    "clear",
+    "heatwave",
+    "heavy_rain",
+    "storm",
+    "cold_snap",
+    "dry_windy"
+  ],
+  "visualOverlays": [
+    "electricity",
+    "water",
+    "traffic",
+    "emergency_coverage",
+    "health_risk",
+    "crime_patrol",
+    "trust",
+    "pollution",
+    "maintenance"
+  ]
+}
